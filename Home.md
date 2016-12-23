@@ -9,7 +9,7 @@ Preciso dos dados do cliente para emissão de nota fiscal e manifesto dos itens.
 **1.3 Quais campos são necessários?** 
 Código do Cliente,Nome completo/Nome Fantasia, Razão Social (para Pessoa Jurídica), CPF/CNPJ, Inscrição Estadual, Inscrição Municipal, Tipo de Cliente(Pessoa Jurídica/Pessoa Física), Endereço de entrega, Endereço de faturamento, CEP, Endereço, Complemento, Número, Bairro, Cidade, Estado, Telefone, Celular, Telefone fixo, E-mail, Home Page.
 
-**1.4 Quais campos são obrigatórios? **
+**1.4 Quais campos são obrigatórios?**
 Nome completo/Nome Fantasia,Razão Social (para Pessoa Jurídica), CPF/CNPJ, Endereço de entrega, Endereço de fatura, CEP, Endereço,Complemento, Número, Bairro, Cidade, Estado, Telefone.
 
 **1.5 Quais campos são facultativos?**
