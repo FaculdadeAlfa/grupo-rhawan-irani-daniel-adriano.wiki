@@ -1,1 +1,0 @@
-Página para armazenar documentação de requisitos do projeto
